@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`UserCard Test Cases matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="user-info"
+    style="text-align: center;"
+  >
+    <p>
+      <strong>
+        Name:
+      </strong>
+       Alice
+    </p>
+    <p>
+      <strong>
+        Email:
+      </strong>
+       alice@gmail.com
+    </p>
+    <p>
+      <strong>
+        Role:
+      </strong>
+       admin
+    </p>
+  </div>
+</DocumentFragment>
+`;

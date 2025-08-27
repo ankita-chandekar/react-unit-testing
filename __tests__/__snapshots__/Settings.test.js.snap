@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Settings Component Test Cases matches snapshot 1`] = `
+<DocumentFragment>
+  <div>
+    <h1>
+      Settings
+    </h1>
+    <p>
+      Current theme: 
+      <strong>
+        light
+      </strong>
+    </p>
+    <button>
+      Toggle Theme
+    </button>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,33 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Home Component Test Cases matches snapshot 1`] = `
+<DocumentFragment>
+  <div>
+    <h1>
+      User Info
+    </h1>
+    <select>
+      <option
+        value="1"
+      >
+        Alice
+      </option>
+      <option
+        value="2"
+      >
+        Bob
+      </option>
+    </select>
+    <div
+      data-testid="user-card"
+    >
+      Alice
+    </div>
+    <button
+      style="margin-top: 16px;"
+    >
+      View Profile
+    </button>
+  </div>
+</DocumentFragment>
+`;

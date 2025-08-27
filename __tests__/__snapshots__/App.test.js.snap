@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Test App Component matches snapshot for App component 1`] = `
+<DocumentFragment>
+  <div
+    class="container"
+  >
+    <nav
+      style="margin-bottom: 20px; display: flex; gap: 20px; justify-content: center;"
+    >
+      <a
+        href="/"
+      >
+        Home
+      </a>
+      <a
+        href="/settings"
+      >
+        Settings
+      </a>
+    </nav>
+    <div>
+      <h1>
+        User Info
+      </h1>
+      <select />
+    </div>
+  </div>
+</DocumentFragment>
+`;
